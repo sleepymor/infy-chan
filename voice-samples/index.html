@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infy-chan voice samples</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; background: #111; color: #eee; }
+    h1 { font-size: 1.35rem; }
+    .sample { border: 1px solid #333; border-radius: 10px; padding: 0.9rem 1rem; margin: 0.8rem 0; background: #1b1b1b; }
+    .sample.current { border-color: #4f9; }
+    .label { font-weight: 650; margin-bottom: 0.2rem; }
+    .meta { color: #aaa; font-size: 0.9rem; margin-bottom: 0.6rem; }
+    audio { width: 100%; }
+  </style>
+</head>
+<body>
+  <h1>Infy-chan voice samples</h1>
+  <p>Current live setting is marked green: <strong>Vestia Zeta RVC</strong> over <strong>zh-CN-XiaoyiNeural</strong> (pitch +25 Hz, rate +8%), RVC pitch +2, index 0.5. Indonesian is now the default reply language.</p>
+
+  <div class="sample current">
+    <div class="label">Vestia Zeta RVC — full mesugaki line, Indonesian (current live)</div>
+    <div class="meta">Real TTS + RVC path · Edge zh-CN-XiaoyiNeural +25 Hz +8% · RVC pitch +2 · index 0.5 · peak-limited · total ~4 s after warmup</div>
+    <audio controls src="zeta-mesugaki-id-p2.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Vestia Zeta RVC — Indonesian, pitch 0</div>
+    <div class="meta">pitch 0 · index 0.5 · neutral, closest to the source pitch</div>
+    <audio controls src="zeta-xiaoyi-id-p0.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Vestia Zeta RVC — Indonesian, pitch +2</div>
+    <div class="meta">pitch +2 · index 0.5</div>
+    <audio controls src="zeta-xiaoyi-id-p2.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Vestia Zeta RVC — Indonesian, pitch +4</div>
+    <div class="meta">pitch +4 · index 0.5 · brighter</div>
+    <audio controls src="zeta-xiaoyi-id-p4.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Vestia Zeta RVC — Indonesian, pitch +2, index 0.7</div>
+    <div class="meta">pitch +2 · index 0.7 · closer to the model, more artefact risk</div>
+    <audio controls src="zeta-xiaoyi-id-p2-index07.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Vestia Zeta RVC — English, pitch +2</div>
+    <div class="meta">pitch +2 · index 0.5</div>
+    <audio controls src="zeta-xiaoyi-en-p2.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Miku RVC — full mesugaki line, Indonesian (rollback option)</div>
+    <div class="meta">Applio · binant/Hatsune_Miku__RVC_v2_ · pitch 0 · index 0.5 · previous live voice</div>
+    <audio controls src="miku-mesugaki-id-p0.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Miku RVC — Indonesian, pitch 0 (candidate)</div>
+    <div class="meta">Applio · binant/Hatsune_Miku__RVC_v2_ · pitch 0 · index 0.5 · warm conversion ~1.2 s per 6.5 s clip</div>
+    <audio controls src="miku-xiaoyi-id-p0.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Miku RVC — Indonesian, pitch +3 (candidate)</div>
+    <div class="meta">pitch +3 · index 0.5</div>
+    <audio controls src="miku-xiaoyi-id-p3.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Miku RVC — Indonesian, pitch +6 (candidate)</div>
+    <div class="meta">pitch +6 · index 0.5</div>
+    <audio controls src="miku-xiaoyi-id-p6.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Miku RVC — Indonesian, pitch +3, lighter index</div>
+    <div class="meta">pitch +3 · index 0.25 · keeps more of the source accent</div>
+    <audio controls src="miku-xiaoyi-id-p3-lessindex.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Miku RVC — English, pitch 0 (candidate)</div>
+    <div class="meta">pitch 0 · index 0.5</div>
+    <audio controls src="miku-xiaoyi-en-p0.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Miku RVC — English, pitch +3 (candidate)</div>
+    <div class="meta">pitch +3 · index 0.5</div>
+    <audio controls src="miku-xiaoyi-en-p3.wav"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Xiaoyi — Indonesian (TTS source)</div>
+    <div class="meta">zh-CN-XiaoyiNeural · +25 Hz · +8%</div>
+    <audio controls src="chinese-xiaoyi-id.mp3"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Xiaoyi — English (TTS source)</div>
+    <div class="meta">zh-CN-XiaoyiNeural · +25 Hz · +8%</div>
+    <audio controls src="chinese-xiaoyi-en.mp3"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Japanese — Indonesian</div>
+    <div class="meta">ja-JP-NanamiNeural · +25 Hz · +8%</div>
+    <audio controls src="japanese-nanami-id.mp3"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Japanese — Indonesian, softer</div>
+    <div class="meta">ja-JP-NanamiNeural · +10 Hz · +4%</div>
+    <audio controls src="japanese-nanami-id-soft.mp3"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Japanese — Indonesian, stronger</div>
+    <div class="meta">ja-JP-NanamiNeural · +35 Hz · +12%</div>
+    <audio controls src="japanese-nanami-id-strong.mp3"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Japanese — English</div>
+    <div class="meta">ja-JP-NanamiNeural · +25 Hz · +8%</div>
+    <audio controls src="japanese-nanami-en.mp3"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Korean — Indonesian</div>
+    <div class="meta">ko-KR-SunHiNeural · +25 Hz · +8%</div>
+    <audio controls src="korean-sunhi-id.mp3"></audio>
+  </div>
+
+  <div class="sample">
+    <div class="label">Gadis — Indonesian (previous)</div>
+    <div class="meta">id-ID-GadisNeural · +25 Hz · +8%</div>
+    <audio controls src="current-gadis-id.mp3"></audio>
+  </div>
+</body>
+</html>

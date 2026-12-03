@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Runtime state — never commit secrets or local database files
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/state/
+logs/
+*.log
+coverage/
+
+# Local scratch / backups produced by tooling
+*.bak-*
+tmp/
+
+# Optional RVC / Applio voice conversion environment and model weights
+.rvc-venv/
+rvc/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

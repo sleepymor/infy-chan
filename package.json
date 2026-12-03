@@ -1,0 +1,38 @@
+{
+  "name": "infy-chan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Infy-chan — Informatics community Discord bot (Uptime Kuma status, ITK live watch, security radar, repo of the week, utilities). Optional local LLM narration and opt-in mention replies, no paid APIs.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"process.exit(0)\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node --disable-warning=ExperimentalWarning --env-file=.env dist/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --env-file=.env src/index.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"tests/**/*.test.ts\"",
+    "register-commands": "node --disable-warning=ExperimentalWarning --env-file=.env scripts/register-commands.ts",
+    "db:init": "node --disable-warning=ExperimentalWarning --env-file=.env scripts/init-db.ts",
+    "doctor": "node --disable-warning=ExperimentalWarning --env-file=.env scripts/doctor.ts"
+  },
+  "dependencies": {
+    "@discordjs/voice": "0.19.2",
+    "cheerio": "1.2.0",
+    "discord.js": "14.27.0",
+    "ffmpeg-static": "5.3.0",
+    "libsodium-wrappers": "0.8.4",
+    "opusscript": "0.1.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "7.0.2"
+  },
+  "allowScripts": {
+    "ffmpeg-static@5.3.0": true
+  }
+}
